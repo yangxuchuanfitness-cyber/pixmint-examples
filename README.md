@@ -1,16 +1,16 @@
 # Pixmint examples
 
-A portrait can keep its smile while the jacket buttons move. A chair can change shape along with its upholstery. These examples show what to check after you run an image edit or generate a short video.
+Which parts of a photo survive an edit? Start with a detail you can check, like the hands around a cup or the shadow under a chair. Each example includes the input order, settings, original prompt and a link to the result.
 
-Each example includes the input order, the selected model and settings, the exact prompt used in that run, and a link to the result. Start with the task closest to yours.
+The two portrait examples follow the English Pixmint page tested on December 27, 2026 with Seedream 5.0 Flash. Each also links to the earlier GPT Image 2.6 Sunburst result.
 
 ### [Assign one job to each of three references](examples/reference-roles.md)
 
-The gray hoodie becomes a burgundy jacket. A green sofa and tall windows appear behind the subject. Her auburn hair, smile and selfie pose remain recognizable. The crop is tighter and the buttons shift. The portrait does not show the trousers, so their fit cannot be evaluated.
+The gray hoodie becomes a burgundy jacket and top. The selfie pose, smile and hoop earring are recognizable. Daylight comes from the left and a green sofa appears on the right. The crop leaves the trousers and part of the jacket outside the frame. It cannot show the fit of the suit or the full button pattern.
 
 ### [Change the room while keeping both hands on a cup](examples/long-prompt.md)
 
-The warm café and street give way to a bright office and skyline. The subject still smiles and holds the cup with both hands. The curls, pendant and wood grain change. One result cannot establish whether longer prompts preserve faces better.
+The café becomes a bright office with a city skyline and a glass partition. The subject still smiles, wears a cream sweater and holds the cup with both hands. Some curls shift, and the requested plant is hard to identify. This single output cannot tell us whether a longer prompt preserves faces better.
 
 ### [Replace one chair and inspect the floor around it](examples/chair.md)
 
@@ -22,10 +22,10 @@ The red bulb moves from right to front to left, and the nozzle ends on the right
 
 ## Try an example
 
-1. Open the example and compare the original with the result on the linked page.
-2. Use images you have permission to edit. Match the reference order and check the model settings.
-3. Adapt the details to your own images. Compare one change and one detail you asked to keep.
+1. Open a case and compare the source with the linked result.
+2. Use images you have permission to edit. Match the input order, model and settings.
+3. Run the prompt and compare one change and one detail you asked to keep.
 
-These are individual runs by the Pixmint team. Outputs can vary. Model availability and credit costs can change. Check the cost in the editor before generating. Photo edits require sign-in and credits.
+Pixmint offers a limited guest trial for Seedream 5.0 Flash. Other models and video generation may require sign-in and credits. Check the editor before you generate.
 
-This collection contains text only. The example media stays on Pixmint. You do not need to share your own photos or account details here.
+These are individual runs by the Pixmint team. Results can vary. All media stays on Pixmint.

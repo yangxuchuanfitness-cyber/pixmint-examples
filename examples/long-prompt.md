@@ -2,19 +2,19 @@
 
 Turn a casual café portrait into a work profile photo while keeping the expression, hands, cup and sweater.
 
-[See the input and result on Pixmint](https://pixmint.ai/image-to-image?utm_source=github.com&utm_medium=referral&utm_campaign=pixmint_examples&utm_content=long-prompt#long-prompt)
+[Compare the references and result on Pixmint](https://pixmint.ai/image-to-image?utm_source=github.com&utm_medium=referral&utm_campaign=pixmint_examples&utm_content=long-prompt#long-prompt)
 
 ## Setup
 
-GPT Image 2.6 Sunburst · 1K · 3:4 · standard quality · Keep face enabled
+Seedream 5.0 Flash · 1K · 3:4 · one image · December 27, 2026
 
 1. Portrait with a cup for the subject, framing and foreground
 
-Describe the new setting first. List what must stay, give the portrait priority over the setting and enable Keep face. Inspect where the fingers meet the cup.
+Use just the café portrait. Describe the office first, then specify the details of the person and cup to preserve.
+
+Select the result on the English page to load the images and prompt. Check that Seedream 5.0 Flash is selected before generating. This run used no extra face lock.
 
 ## Prompt used in this run
-
-Pixmint also applied the reference roles selected in the editor. This is the original user prompt.
 
 ```text
 Edit this portrait for my work profile. Change only the café behind me into a bright, modern office. Through the tall windows on my left, show a soft city skyline. Put a glass partition, a light oak desk and a leafy plant in the distance on my right. Keep the background slightly out of focus and the light coming from the same side as in the photo.
@@ -24,16 +24,20 @@ Keep my face, age, skin texture, smile, gaze and curls as they are. Keep my crea
 
 ## What changed
 
-The warm café and street give way to a bright office and skyline. The subject still smiles and holds the cup with both hands.
+[Open the Seedream 5.0 Flash result](https://pixmint.ai/examples/i2i-flash-long.webp)
 
-The curls, pendant and wood grain change. One result cannot establish whether longer prompts preserve faces better.
+The café becomes a bright office with a city skyline and a glass partition. The subject still smiles, wears a cream sweater and holds the cup with both hands.
+
+Some curls shift, and the requested plant is hard to identify. This single output cannot tell us whether a longer prompt preserves faces better.
 
 ## How to check your own result
 
-Follow the rim of the cup from one thumb to the other. Then compare the curls against the window, the pendant and the grain of the tabletop.
+Follow the rim of the cup between the thumbs, then check the curls against the window. To test prompt length, repeat the edit with a shorter prompt and the same photo and settings.
 
-### Did a longer prompt preserve the face better?
+## Earlier run
 
-This example has one output and no matched short-prompt control. It shows which visible details survived this edit. Measuring the effect of length would require a separate comparison with the same input and settings.
+[Open the December 20, 2026 GPT Image 2.6 Sunburst result](https://pixmint.ai/examples/i2i-portrait-office.webp)
+
+The earlier run used the same prompt with standard quality and Keep face enabled. The English example now shows the December 27 run. Both the model and settings changed, so this pair cannot isolate the effect of either.
 
 [All examples](../README.md)
